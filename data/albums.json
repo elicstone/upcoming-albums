@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-28",
   "source_url": "https://pitchfork.com/news/new-album-releases/",
   "source_count": 61,
   "retain_days": 14,
@@ -11,91 +11,6 @@
     "date_headings": 18
   },
   "albums": [
-    {
-      "artist": "Aesop Rock and Blockhead",
-      "title": "Trouble Mountain",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Anna Butterss / John Raymond / Ben Lumsdaine",
-      "title": "Beginningless",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Belly Gang Kushington",
-      "title": "Good Dope Sell Itself",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Blackhaine",
-      "title": "Saints in the Wethouse",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Fucked Up",
-      "title": "Year of the Rooster",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Jake Bugg",
-      "title": "Alamo",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Jan St. Werner",
-      "title": "Squares Will Fall",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Kim Deal",
-      "title": "Live at the Barbican",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Krill",
-      "title": "Secret Language",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Radie Peat",
-      "title": "No Human Tongue Can Tell",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Snoh Aalegra",
-      "title": "Legendary Love",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Tami Hart",
-      "title": "Tami Hart",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "U2",
-      "title": "Carnaval De Luz",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Various Artists",
-      "title": "20th Century Paddy: The Songs of Shane MacGowan",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Various Artists",
-      "title": "Snowed In: A Merge Records Holiday Album",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Wavves",
-      "title": "Cherry Soda",
-      "release_date": "2026-11-13"
-    },
-    {
-      "artist": "Westside Gunn",
-      "title": "Heelmatic",
-      "release_date": "2026-11-13"
-    },
     {
       "artist": "Bodywash",
       "title": "Laughing at Noise",
