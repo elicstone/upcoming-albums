@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "source": {
     "headline": "New Music Releases and Upcoming Albums in 2026 and 2027",
     "modified": "2026-11-02T17:05:17.380-05:00",
@@ -9,7 +9,7 @@
   "album_count": 61,
   "pattern_count": 67,
   "feed_sha256": "224546f6bfc1149108399058a810523577f673c6974523811c20098c441f400c",
-  "verified_at": "2026-11-28T21:43:09.404960+00:00",
+  "verified_at": "2026-11-29T21:43:45.226427+00:00",
   "last_source_fetch": "2026-11-26",
   "next_source_fetch": "2026-12-03",
   "update_mode": "retention only",
