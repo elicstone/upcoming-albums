@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source": {
     "headline": "New Music Releases and Upcoming Albums in 2026 and 2027",
     "modified": "2026-11-02T17:05:17.380-05:00",
-    "date_headings": 18
+    "date_headings": 17
   },
-  "source_count": 61,
-  "album_count": 61,
-  "pattern_count": 67,
-  "feed_sha256": "224546f6bfc1149108399058a810523577f673c6974523811c20098c441f400c",
-  "verified_at": "2026-12-02T12:26:33.994113+00:00",
-  "last_source_fetch": "2026-11-26",
-  "next_source_fetch": "2026-12-03",
-  "update_mode": "retention only",
+  "source_count": 48,
+  "album_count": 63,
+  "pattern_count": 69,
+  "feed_sha256": "ca473efd34211da340b3ede08c87c04a8e0617d475d951ee0054228ead6e56c2",
+  "verified_at": "2026-12-03T16:32:34.867545+00:00",
+  "last_source_fetch": "2026-12-03",
+  "next_source_fetch": "2026-12-10",
+  "update_mode": "source refresh",
   "gist_raw_url": "https://gist.githubusercontent.com/elicstone/a04cecae2e6a2ada2b969e752831d332/raw/gistfile1.txt"
 }

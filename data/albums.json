@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source_url": "https://pitchfork.com/news/new-album-releases/",
-  "source_count": 61,
+  "source_count": 48,
   "retain_days": 14,
-  "last_source_fetch": "2026-11-26",
+  "last_source_fetch": "2026-12-03",
   "source_metadata": {
     "headline": "New Music Releases and Upcoming Albums in 2026 and 2027",
     "modified": "2026-11-02T17:05:17.380-05:00",
-    "date_headings": 18
+    "date_headings": 17
   },
   "albums": [
     {
@@ -145,6 +145,11 @@
       "artist": "Robbie Bennett",
       "title": "Steloken/Circulation",
       "release_date": "2026-12-11"
+    },
+    {
+      "artist": "Ariana Grande",
+      "title": "The Eternal Sunshine Tour Live",
+      "release_date": "2026-12-12"
     },
     {
       "artist": "Hot Chip",
@@ -309,6 +314,11 @@
     {
       "artist": "Liars",
       "title": "A Ban on Plastic Bag Bans",
+      "release_date": "2027-03-05"
+    },
+    {
+      "artist": "Pierre Kwenders",
+      "title": "Triangle D’or: Shadows Into Gold",
       "release_date": "2027-03-05"
     },
     {
